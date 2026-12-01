@@ -1,23 +1,18 @@
-#about-product {
+#about-product,
+#about-team {
   padding: 0 48px 100px;
   max-width: 1400px;
   margin: 0 auto;
 }
 
-#about-product .header {
+#about-product .header,
+#about-team .header {
   margin-bottom: 48px;
 }
 
-#about-product .subtitle {
+#about-product .subtitle,
+#about-team .subtitle {
   max-width: 540px;
-}
-
-/* Contenedor del visor: flecha | video | flecha */
-#about-product .video-showcase {
-  display: grid;
-  grid-template-columns: 54px minmax(0, 1fr) 54px;
-  align-items: center;
-  gap: 18px;
 }
 
 /* Marco del video */
@@ -46,29 +41,13 @@
   display: block;
 }
 
-
-@media (max-width: 760px) {
-  #about-product .video-showcase {
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
-
-  .video-shell {
-    grid-column: 1 / -1;
-    grid-row: 1;
-  }
-
-  #about-product .video-showcase .prev,
-  #about-product .video-showcase .next {
-    justify-self: stretch;
-  }
-}
-
 @media (max-width: 640px) {
-  #about-product {
+  #about-product,
+  #about-team {
     padding: 0 24px 60px;
   }
-  #about-product .header {
+  #about-product .header,
+  #about-team .header {
     margin-bottom: 36px;
   }
 }

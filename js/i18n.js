@@ -141,9 +141,16 @@
       'stats.route4': 'Ruta D',
       'stats.demoNote': 'Datos demostrativos: no representan métricas reales de SecurityBus.',
 
-      'about.titlePrefix': 'SOBRE EL',
-      'about.prev': 'Video anterior',
-      'about.next': 'Video siguiente',
+      'about.product.eyebrow': 'Demo',
+      'about.product.titlePrefix': 'SOBRE EL',
+      'about.product.title': 'PRODUCTO',
+      'about.product.subtitle': 'Una vista directa de SecurityBus en acción: monitoreo, alertas y control operativo para rutas más seguras.',
+      'about.product.iframeTitle': 'Acerca del producto SecurityBus',
+      'about.team.eyebrow': 'Equipo',
+      'about.team.titlePrefix': 'SOBRE EL',
+      'about.team.title': 'EQUIPO',
+      'about.team.subtitle': 'Conoce al equipo detrás de SecurityBus y la visión que impulsa una operación de transporte más segura.',
+      'about.team.iframeTitle': 'Acerca del equipo SecurityBus',
 
       'gallery.eyebrow': 'Interfaz',
       'gallery.titleA': 'GALERÍA DEL',
@@ -299,9 +306,16 @@
       'stats.route4': 'Route D',
       'stats.demoNote': 'Demo data: these are not real SecurityBus metrics.',
 
-      'about.titlePrefix': 'ABOUT THE',
-      'about.prev': 'Previous video',
-      'about.next': 'Next video',
+      'about.product.eyebrow': 'Demo',
+      'about.product.titlePrefix': 'ABOUT THE',
+      'about.product.title': 'PRODUCT',
+      'about.product.subtitle': 'A direct look at SecurityBus in action: monitoring, alerts, and operational control for safer routes.',
+      'about.product.iframeTitle': 'About the product SecurityBus',
+      'about.team.eyebrow': 'Team',
+      'about.team.titlePrefix': 'ABOUT THE',
+      'about.team.title': 'TEAM',
+      'about.team.subtitle': 'Meet the team behind SecurityBus and the vision driving a safer transport operation.',
+      'about.team.iframeTitle': 'About the team SecurityBus',
 
       'gallery.eyebrow': 'Interface',
       'gallery.titleA': 'PRODUCT',
@@ -320,43 +334,6 @@
   }
 
   const CAROUSELS = {
-    videos: {
-      srcs: [
-        'https://www.youtube.com/embed/Nsoj39fO-LI',
-        'https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/embed.aspx?UniqueId=5ad4cd83-0852-47ee-bfc0-eb02d4da4ccd&embed=%7B%22ust%22%3Afalse%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create'
-      ],
-      slides: {
-        es: [
-          {
-            eyebrow: 'Demo',
-            title: 'PRODUCTO',
-            subtitle: 'Una vista directa de SecurityBus en acción: monitoreo, alertas y control operativo para rutas más seguras.',
-            iframeTitle: 'Acerca del producto SecurityBus'
-          },
-          {
-            eyebrow: 'Equipo',
-            title: 'EQUIPO',
-            subtitle: 'Conoce al equipo detrás de SecurityBus y la visión que impulsa una operación de transporte más segura.',
-            iframeTitle: 'Acerca del equipo SecurityBus'
-          }
-        ],
-        en: [
-          {
-            eyebrow: 'Demo',
-            title: 'PRODUCT',
-            subtitle: 'A direct look at SecurityBus in action: monitoring, alerts, and operational control for safer routes.',
-            iframeTitle: 'About the product SecurityBus'
-          },
-          {
-            eyebrow: 'Team',
-            title: 'TEAM',
-            subtitle: 'Meet the team behind SecurityBus and the vision driving a safer transport operation.',
-            iframeTitle: 'About the team SecurityBus'
-          }
-        ]
-      }
-    },
-
     gallery: {
       srcs: {
         es: [

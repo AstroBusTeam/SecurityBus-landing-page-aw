@@ -5,7 +5,6 @@
     initNavbar()
     initHeroScroll()
     initFadeUp()
-    initVideoCarousel()
     initGalleryCarousel()
     initPrefetch()
   })
@@ -150,24 +149,6 @@
     document.addEventListener('langchange', draw)
 
     draw()
-  }
-
-  /* =========================================================
-     CARRUSEL DE VIDEOS (sección Sobre el producto)
-     ========================================================= */
-  function initVideoCarousel() {
-    initCarousel('videos', 'aboutPrev', 'aboutNext', (slide, index, total) => {
-      const iframe = document.getElementById('aboutVideo')
-      const srcs = window.SB.CAROUSELS.videos.srcs
-
-      iframe.src = srcs[index]
-      iframe.title = slide.iframeTitle
-      document.getElementById('aboutEyebrow').textContent = slide.eyebrow
-      document.getElementById('aboutSlideTitle').textContent = slide.title
-      document.getElementById('aboutSlideSubtitle').textContent = slide.subtitle
-      document.getElementById('aboutCaptionTitle').textContent = slide.title
-      document.getElementById('aboutCounter').textContent = (index + 1) + '/' + total
-    })
   }
 
   /* =========================================================

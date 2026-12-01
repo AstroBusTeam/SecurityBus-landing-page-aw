@@ -568,34 +568,56 @@
     <!-- ===================================================== -->
     <section class="section" id="about-product">
     <div class="header" data-fade>
-        <!-- El eyebrow cambia con el slide activo (lo actualiza main.js) -->
-        <div class="eyebrow" id="aboutEyebrow">Demo</div>
+        <div class="eyebrow" data-i18n="about.product.eyebrow">Demo</div>
         <h2 class="title">
-        <span data-i18n="about.titlePrefix">SOBRE EL</span><br />
-        <span class="green" id="aboutSlideTitle">PRODUCTO</span>
+        <span data-i18n="about.product.titlePrefix">SOBRE EL</span><br />
+        <span class="green" data-i18n="about.product.title">PRODUCTO</span>
         </h2>
-        <p class="subtitle" id="aboutSlideSubtitle">
+        <p class="subtitle" data-i18n="about.product.subtitle">
         Una vista directa de SecurityBus en acción: monitoreo, alertas y control operativo para rutas más seguras.
         </p>
     </div>
 
-    <!-- Visor con carrusel -->
-    <div class="video-showcase" data-fade data-fade-delay="100">
-        <button class="arrow prev" id="aboutPrev" data-i18n-aria="about.prev" aria-label="Video anterior">‹</button>
-
-        <div class="video-shell">
-        <iframe class="video" id="aboutVideo"
-                src=""
+    <!-- Video del producto -->
+    <div class="video-shell" data-fade data-fade-delay="100">
+        <iframe class="video"
+                src="https://www.youtube.com/embed/kXPcDeqBa3o?si=OEbWou1EW-MrMbvB"
                 title="Acerca del producto SecurityBus"
+                data-i18n-aria="about.product.iframeTitle" aria-label="Acerca del producto SecurityBus"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen></iframe>
         <div class="caption">
-            <span id="aboutCaptionTitle">PRODUCTO</span>
-            <span id="aboutCounter">1/2</span>
+            <span data-i18n="about.product.title">PRODUCTO</span>
         </div>
-        </div>
+    </div>
+    </section>
 
-        <button class="arrow next" id="aboutNext" data-i18n-aria="about.next" aria-label="Video siguiente">›</button>
+    <!-- ===================================================== -->
+    <!-- ABOUT THE TEAM  -->
+    <!-- ===================================================== -->
+    <section class="section" id="about-team">
+    <div class="header" data-fade>
+        <div class="eyebrow" data-i18n="about.team.eyebrow">Equipo</div>
+        <h2 class="title">
+        <span data-i18n="about.team.titlePrefix">SOBRE EL</span><br />
+        <span class="green" data-i18n="about.team.title">EQUIPO</span>
+        </h2>
+        <p class="subtitle" data-i18n="about.team.subtitle">
+        Conoce al equipo detrás de SecurityBus y la visión que impulsa una operación de transporte más segura.
+        </p>
+    </div>
+
+    <!-- Video del equipo -->
+    <div class="video-shell" data-fade data-fade-delay="100">
+        <iframe class="video"
+                src="https://www.youtube.com/embed/56sEjoQ08Gk?si=-OTb5JzIB4Al_SNr"
+                title="Acerca del equipo SecurityBus"
+                data-i18n-aria="about.team.iframeTitle" aria-label="Acerca del equipo SecurityBus"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        <div class="caption">
+            <span data-i18n="about.team.title">EQUIPO</span>
+        </div>
     </div>
     </section>
 
